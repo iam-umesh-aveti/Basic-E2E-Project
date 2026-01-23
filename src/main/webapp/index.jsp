@@ -63,4 +63,9 @@
     </section>
 
     <!-- FOOTER -->
-    <foote
+    <footer>
+        <p>© 2026 UBoundFree.life | Made with ❤️ for explorers</p>
+    </footer>
+
+</body>
+</html>
