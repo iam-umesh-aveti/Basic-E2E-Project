@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name : cont1
-          image : umesh2425/registry:1.0
+          image : umesh2425/registry:travel
           ports:
             - containerPort : 8080
 
