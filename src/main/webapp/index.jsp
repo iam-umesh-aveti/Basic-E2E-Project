@@ -26,7 +26,7 @@
                     rgba(0, 0, 0, 0.45),
                     rgba(0, 0, 0, 0.45)
                 ),
-                url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+                url("https://images.unsplash.com/photo-1491553895911-0055eca6402d"); /* TOURIST IMAGE */
             background-size: cover;
             background-position: center;
             display: flex;
@@ -77,8 +77,8 @@
     <section class="hero">
         <div class="hero-text">
             <h1>UBoundFree.life</h1>
-            <p>Nature | Travel | Live Freely</p>
-            <button>Explore Nature</button>
+            <p>Explore the World • Discover New Places</p>
+            <button>Start Your Journey</button>
         </div>
     </section>
 
