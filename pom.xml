@@ -4,13 +4,13 @@
 	<groupId>in.javahome</groupId>
 	<artifactId>myweb</artifactId>
 	<packaging>war</packaging>
-	<version>8.8.6</version>
+	<version>8.8.7</version>
 	<name>Java Home myweb</name>
 	<url>http://maven.apache.org</url>
 	
 	<properties>
 		<docker.image.prefix>kammana</docker.image.prefix>
-		<sonar.host.url>http://100.52.183.117:9000/</sonar.host.url>
+		<sonar.host.url>http://44.203.223.50:9000/</sonar.host.url>
 
 	</properties>
 	<dependencies>
@@ -29,7 +29,7 @@
 		 
 		<repository>
 		    <id>nexus</id>
-		    <url>http://44.197.194.111:8081/repository/mynexusrepo/</url>
+		    <url>http://98.86.174.163:8081/repository/mynexusrepo/</url>
 		</repository>
   	</distributionManagement>
 	
